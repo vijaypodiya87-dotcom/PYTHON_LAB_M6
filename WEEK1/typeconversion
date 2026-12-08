@@ -1,0 +1,12 @@
+a=10
+b=15.1
+name="vijay"
+value=True
+print(a)
+print(type(a))
+print(b)
+print(type(b))
+print(name)
+print(type(name))
+print(value)
+print(type(value))
