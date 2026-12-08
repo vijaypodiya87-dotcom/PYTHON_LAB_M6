@@ -1,0 +1,9 @@
+principle=float(input("Enter principle amount="))
+interest=float(input("Enter annual interest rate(%)="))
+time=float(input("Enter time in years="))
+
+simple_interest=(principle*interest*time)/100
+total_amount=principle+simple_interest
+
+print("simple interest=",simple_interest)
+print("total amount",total_amount)
