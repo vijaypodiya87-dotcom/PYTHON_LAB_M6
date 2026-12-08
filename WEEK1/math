@@ -1,0 +1,6 @@
+import math
+print("pi value=",math.pi)
+print("square root of 36=",math.sqrt(36))
+print("cos(0)=",math.cos(0))
+print("sin(90)=",math.sin(90))
+print("sin(90)=",round(math.sin(90),2))
